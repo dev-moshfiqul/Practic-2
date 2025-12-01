@@ -3,156 +3,158 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Practice</title>
+  <title>practic</title>
   <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
 </head>
 
-<body class="bg-white">
+<body class="bg-[#F0FFF0]">
 
-  <!-- NAVBAR -->
-  <section class="w-full bg-[#F0FFF0]">
-    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-4">
+  <!-- Navbar -->
+  <section class="w-full bg-[#F0FFF0] flex items-center justify-between px-6 py-4 shadow-md">
 
-      <!-- Logo -->
-      <img class="w-[130px]" src="ICON/Logo.png" alt="">
+    <!-- Logo -->
+    <img class="w-[150px]" src="ICON/Logo.png" alt="logo">
 
-      <!-- Menu -->
-      <ul class="hidden md:flex items-center space-x-8 text-gray-700 font-medium">
-        <li><a href="#">Books</a></li>
-        <li><a href="#">Courses</a></li>
-        <li><a href="#">Blog</a></li>
-        <li><a href="#">About</a></li>
-        <a class="px-5 py-3 bg-[#21B573] rounded-full text-white" href="">Sign Up</a>
-      </ul>
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex items-center space-x-10 text-gray-700 font-semibold">
+      <li><a href="#">Books</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+      <a class="px-5 py-2 bg-[#21B573] rounded-full text-white" href="#">Sign Up</a>
+    </ul>
 
-      <!-- Mobile Menu Button -->
-      <div class="md:hidden text-3xl cursor-pointer">☰</div>
+    <!-- Hamburger (Mobile) -->
+    <button class="md:hidden text-3xl" onclick="toggleMenu()">☰</button>
 
+  </section>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md p-4">
+    <ul class="space-y-4 text-gray-700 font-semibold">
+      <li><a href="#">Books</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">Contact</a></li>
+      <a class="px-5 py-2 bg-[#21B573] rounded-full text-white inline-block" href="#">Sign Up</a>
+    </ul>
+  </div>
+
+
+  <!-- Hero Section -->
+  <section class="w-full flex flex-col md:flex-row items-center justify-center px-6 py-10">
+    
+    <!-- Text -->
+    <div class="md:w-1/2 text-center md:text-left space-y-4">
+      <h1 class="text-[#FD511A] text-lg font-medium">Are you ready to Learn?</h1>
+
+      <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+        Learn With fun <br>
+        on <span class="text-[#21b573]">any schedule</span>
+      </h1>
+
+      <p class="text-gray-600">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Nemo deserunt nam explicabo.
+      </p>
+
+      <a class="px-6 py-3 inline-block bg-[#21b573] rounded-full text-white" href="#">
+        Get Started
+      </a>
     </div>
+
+    <!-- Image -->
+    <div class="md:w-1/2 mt-8 md:mt-0 flex justify-center">
+      <img class="w-[300px] md:w-[450px]" src="Photos/Illustration.png" alt="">
+    </div>
+
   </section>
 
 
-  <!-- HERO SECTION -->
-  <section class="w-full bg-[#F0FFF0] py-10">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center px-4">
-
-      <!-- Left Text -->
-      <div class="w-full md:w-1/2 text-center md:text-left md:pr-10">
-        <h1 class="text-[#FD511A] text-[16px] pt-4">Are you ready to Learn?</h1>
-
-        <h1 class="text-[36px] md:text-[48px] leading-[45px] md:leading-[50px] font-semibold mt-4">
-          Learn With fun <br>
-          on <span class="text-[#21b573]">any schedule</span>
-        </h1>
-
-        <p class="mt-4">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit.
-          Nemo deserunt nesciunt nam. Explicabo, quaerat adipisci.
-        </p>
-
-        <div class="mt-6">
-          <a class="px-5 py-3 bg-[#21b573] text-white rounded-full" href="#">Get Started</a>
-        </div>
-      </div>
-
-      <!-- Right Image -->
-      <div class="w-full md:w-1/2 mt-8 md:mt-0 flex justify-center">
-        <img class="w-[80%] md:w-full" src="Photos/Illustration.png" alt="">
-      </div>
-
-    </div>
-  </section>
-
-
-
-  <!-- LOGIC CARDS -->
+  <!-- Logic Section -->
   <section class="w-full py-10 bg-[#F8FFFB]">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 px-4">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 px-4">
 
-      <div class="p-5 rounded-xl border-4 border-blue-300 bg-white shadow-xl text-center">
-        <img class="w-[66px] h-[85px] mx-auto" src="ICON/book.png" alt="">
-        <h1 class="mt-2 font-bold">1500+ Topic</h1>
+      <!-- Card -->
+      <div class="bg-white border-2 border-blue-200 shadow-xl rounded-xl p-5 text-center">
+        <img class="w-16 mx-auto" src="ICON/book.png" alt="">
+        <h1 class="font-bold mt-3">1500+ Topic</h1>
         <p>Learn Anything</p>
       </div>
 
-      <div class="p-5 rounded-xl border-4 border-blue-300 bg-white shadow-xl text-center">
-        <img class="w-[66px] h-[85px] mx-auto" src="ICON/Student.png" alt="">
-        <h1 class="mt-2 font-bold">1800+ Students</h1>
-        <p>Grow Knowledge</p>
+      <div class="bg-white border-2 border-blue-200 shadow-xl rounded-xl p-5 text-center">
+        <img class="w-16 mx-auto" src="ICON/Student.png" alt="">
+        <h1 class="font-bold mt-3">1800+ Students</h1>
+        <p>Join Community</p>
       </div>
 
-      <div class="p-5 rounded-xl border-4 border-blue-300 bg-white shadow-xl text-center">
-        <img class="w-[66px] h-[85px] mx-auto" src="ICON/Students.png" alt="">
-        <h1 class="mt-2 font-bold">2500+ Members</h1>
-        <p>Community</p>
+      <div class="bg-white border-2 border-blue-200 shadow-xl rounded-xl p-5 text-center">
+        <img class="w-16 mx-auto" src="ICON/Students.png" alt="">
+        <h1 class="font-bold mt-3">Live Classes</h1>
+        <p>Every Week</p>
       </div>
 
-      <div class="p-5 rounded-xl border-4 border-blue-300 bg-white shadow-xl text-center">
-        <img class="w-[66px] h-[85px] mx-auto" src="ICON/Test.png" alt="">
-        <h1 class="mt-2 font-bold">1200+ Tests</h1>
-        <p>Practice More</p>
+      <div class="bg-white border-2 border-blue-200 shadow-xl rounded-xl p-5 text-center">
+        <img class="w-16 mx-auto" src="ICON/Test.png" alt="">
+        <h1 class="font-bold mt-3">Certificate</h1>
+        <p>After Course</p>
       </div>
 
     </div>
   </section>
 
 
+  <!-- Courses Section -->
+  <section class="py-10">
+    <h1 class="text-center text-3xl font-bold mb-8">Online Courses</h1>
 
-  <!-- COURSES -->
-  <section class="w-full py-10">
-    <h1 class="text-center text-[36px] font-[700] mb-6">Online Courses</h1>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
 
-    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4">
+      <!-- Course Card -->
+      <div class="bg-white p-5 shadow-xl rounded-xl">
+        <img class="w-full h-52 object-cover rounded-lg" src="Photos/Morder pyschology.png" alt="">
+        <h1 class="text-xl font-bold mt-3">Modern Psychology</h1>
+        <p class="text-orange-500 text-sm">Designation</p>
 
-      <!-- Card 1 -->
-      <div class="bg-white p-4 rounded-2xl shadow-xl">
-        <div class="w-full h-52 overflow-hidden">
-          <img class="w-full h-full object-cover" src="Photos/Morder pyschology.png" alt="">
-        </div>
-        <h1 class="text-xl font-semibold mt-3 ml-2">Modern Psychology</h1>
-        <p class="text-orange-500 text-sm ml-2">Designation</p>
-        <button class="bg-green-500 text-white rounded-lg px-5 py-2 mt-3 text-sm">
-          Buy Course
-        </button>
+        <button class="bg-green-500 text-white px-5 py-2 rounded-lg mt-2">Buy Course</button>
 
-        <div class="flex justify-between mt-5 text-sm text-blue-800">
-          <p>📆 Start: 01 Dec 2025</p>
+        <div class="flex justify-between text-sm mt-4 text-blue-700">
+          <p>📆 Start 01 December 2025</p>
           <p>👥 60 Seats</p>
         </div>
       </div>
 
+      <!-- Copy 2 -->
+      <div class="bg-white p-5 shadow-xl rounded-xl">
+        <img class="w-full h-52 object-cover rounded-lg" src="Photos/Morder psyc.png" alt="">
+        <h1 class="text-xl font-bold mt-3">Modern Psychology</h1>
+        <p class="text-orange-500 text-sm">Designation</p>
 
-      <!-- Card 2 -->
-      <div class="bg-white p-4 rounded-2xl shadow-xl">
-        <div class="w-full h-52 overflow-hidden">
-          <img class="w-full h-full object-cover" src="Photos/Morder psyc.png" alt="">
-        </div>
-        <h1 class="text-xl font-semibold mt-3 ml-2">Modern Psychology</h1>
-        <p class="text-orange-500 text-sm ml-2">Designation</p>
-        <button class="bg-green-500 text-white rounded-lg px-5 py-2 mt-3 text-sm">
-          Buy Course
-        </button>
+        <button class="bg-green-500 text-white px-5 py-2 rounded-lg mt-2">Buy Course</button>
 
-        <div class="flex justify-between mt-5 text-sm text-blue-800">
-          <p>📆 Start: 01 Dec 2025</p>
+        <div class="flex justify-between text-sm mt-4 text-blue-700">
+          <p>📆 Start 01 December 2025</p>
           <p>👥 60 Seats</p>
         </div>
       </div>
 
+      <!-- Copy 3 -->
+      <div class="bg-white p-5 shadow-xl rounded-xl">
+        <img class="w-full h-52 object-cover rounded-lg" src="Photos/Morder pychons.png" alt="">
+        <h1 class="text-xl font-bold mt-3">Modern Psychology</h1>
+        <p class="text-orange-500 text-sm">Designation</p>
 
-      <!-- Card 3 -->
-      <div class="bg-white p-4 rounded-2xl shadow-xl">
-        <div class="w-full h-52 overflow-hidden">
-          <img class="w-full h-full object-cover" src="Photos/Morder pychons.png" alt="">
-        </div>
-        <h1 class="text-xl font-semibold mt-3 ml-2">Modern Psychology</h1>
-        <p class="text-orange-500 text-sm ml-2">Designation</p>
-        <button class="bg-green-500 text-white rounded-lg px-5 py-2 mt-3 text-sm">
-          Buy Course
-        </button>
+        <button class="bg-green-500 text-white px-5 py-2 rounded-lg mt-2">Buy Course</button>
 
-        <div class="flex justify-between mt-5 text-sm text-blue-800">
-          <p>📆 Start: 01 Dec 2025</p>
+        <div class="flex justify-between text-sm mt-4 text-blue-700">
+          <p>📆 Start 01 December 2025</p>
           <p>👥 60 Seats</p>
         </div>
       </div>
@@ -161,75 +163,67 @@
   </section>
 
 
-
-
-  <!-- TESTIMONIAL -->
+  <!-- Testimonial -->
   <section class="py-10">
     <h1 class="text-2xl text-center font-bold">Testimonial</h1>
 
-    <div class="flex flex-col md:flex-row items-center justify-center mt-6 px-4">
+    <div class="flex flex-col md:flex-row items-center justify-center mt-6 px-6">
       <img class="w-[120px] h-[120px]" src="Photos/Man.png" alt="">
-      <p class="mt-4 md:mt-0 md:ml-6 text-center md:text-left font-semibold">
-        There are many variations of passages of lorem ipsum available,<br>
-        but the majority have suffered alteration in some form, by injected humour,<br>
-        or randomised words which don't look even slightly believable.
+
+      <p class="mt-5 md:mt-0 md:ml-8 text-center md:text-left text-gray-700">
+        There are many variations of passages of lorem ipsum available,
+        but the majority have suffered alteration in some form.
       </p>
     </div>
   </section>
 
 
-
-
-  <!-- FOOTER -->
-  <footer class="bg-[#282531] text-white py-10">
-    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-4">
+  <!-- Footer -->
+  <section class="w-full bg-[#282531] text-white py-10">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 px-6">
 
       <div>
-        <img class="w-[180px]" src="ICON/Logo.png" alt="">
+        <img class="w-[150px]" src="ICON/Logo.png" alt="">
         <p class="mt-4">
-          Millions of people of all ages and from around <br>
-          the world are improving their lives with us
+          Millions of people from around the world are improving their lives with us.
         </p>
       </div>
 
       <div>
-        <h1 class="font-bold mb-2">Course</h1>
-        <ul class="space-y-1">
+        <h1 class="font-bold">Course</h1>
+        <ul class="mt-3 space-y-2">
           <li>Graphic Design</li>
           <li>Web Design</li>
-          <li>Web Application</li>
-          <li>Canva Design</li>
+          <li>Application</li>
+          <li>Canva</li>
         </ul>
       </div>
 
       <div>
-        <h1 class="font-bold mb-2">Teams</h1>
-        <ul class="space-y-1">
-          <li>Graphic Design</li>
-          <li>Web Design</li>
-          <li>Web Application</li>
-          <li>Canva Design</li>
+        <h1 class="font-bold">Team</h1>
+        <ul class="mt-3 space-y-2">
+          <li>Instructors</li>
+          <li>Developers</li>
+          <li>Designers</li>
+          <li>Support</li>
         </ul>
       </div>
 
       <div>
-        <h1 class="font-bold mb-2">Useful Links</h1>
-        <ul class="space-y-1">
-          <li>Graphic Design</li>
-          <li>Web Design</li>
-          <li>Web Application</li>
-          <li>Canva Design</li>
+        <h1 class="font-bold">Useful Links</h1>
+        <ul class="mt-3 space-y-2">
+          <li>Privacy</li>
+          <li>FAQ</li>
+          <li>Support</li>
+          <li>Blog</li>
         </ul>
       </div>
-
     </div>
 
-    <p class="text-center mt-8 font-bold">
-      copyright ©2025 Develop by
-      <span class="text-orange-700">Md Mosfiqul Haque</span>
+    <p class="text-center mt-8">Copyright ©2025 Developed by 
+      <span class="text-orange-600 font-bold">Md Moshfiqul Haque</span>
     </p>
-  </footer>
+  </section>
 
 </body>
 </html>
-
